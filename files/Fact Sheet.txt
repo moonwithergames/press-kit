@@ -1,0 +1,55 @@
+UNSHROUD
+Fact sheet, 29 December 2026
+
+Developer:      Moonwither Games
+Genre:          Dark fantasy idle RPG, party auto-battler
+Platform:       PC (Windows), Steam
+Release date:   To be announced
+Price:          To be announced
+Players:        Single-player
+Engine:         Godot
+Languages:      English, French, German, Spanish, Brazilian Portuguese, Polish,
+                Russian, Turkish, Japanese, Korean, Simplified Chinese,
+                Traditional Chinese
+Contact:        hello@moonwithergames.com
+Discord:        https://discord.gg/HWqgT9ShjQ
+
+
+IN ONE LINE
+
+A dark fantasy idle RPG where every skill fires on a trigger, and one crit can
+set off your whole party.
+
+
+IN ONE PARAGRAPH
+
+Unshroud is a long-form dark fantasy idle RPG where every skill fires on a
+trigger and one crit can set off your whole party. Recruit, train, and gear a
+team of champions to clear rifts and hunt unique loot. Push back the Shroud to
+uncover new regions and build up settlements across the world map.
+
+
+HOW IT PLAYS
+
+- Every skill waits for a trigger: the start of a turn, a hit landing, a status
+  being applied. You choose the skills, and the fights run on their own.
+- Every rift ends in a boss. Elites and Loot Goblins turn up along the way.
+- Swords, shields, daggers, and staffs roll random affixes. Uniques carry their
+  own powers.
+- Rifts pay Insight, which opens roads across four regions: Eldergrove,
+  Frostveil, the Sunscar Wastes, and the Blackfen Reaches.
+- Set a rift to repeat and walk away. Experience, gold, and materials pile up
+  until you come back for them.
+
+
+THE DEMO
+
+- The Eldergrove region, with the first ten rift tiers
+- Three classes: Knight, Shadow, and Mage
+- Champions up to level 25
+
+
+VIDEOS AND STREAMS
+
+You're welcome to record, stream, and monetize Unshroud. You can use anything
+in this press kit in your videos, thumbnails, and articles. There's no embargo.
